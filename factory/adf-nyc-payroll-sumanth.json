@@ -1,0 +1,16 @@
+{
+	"name": "adf-nyc-payroll-sumanth",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Enabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "cfb5f528-c4e9-4c0a-b316-d9cb836eb488",
+		"tenantId": "fd799da1-bfc1-4234-a91c-72b3a1cb9e26"
+	}
+}
